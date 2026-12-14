@@ -1,0 +1,26 @@
+CREATE DATABASE LibraryManagementSystem;
+USE LibraryManagementSystem;
+
+CREATE TABLE Register(
+ID INT PRIMARY KEY,
+Name VARCHAR (50),
+email VARCHAR (50),
+Phone VARCHAR (50)
+);
+SELECT * FROM Register;
+
+CREATE TABLE Books(
+ISBN VARCHAR (50) PRIMARY KEY,
+Title VARCHAR(100),
+Author VARCHAR (50),
+Category VARCHAR(50),
+Quantity INT
+);
+
+CREATE TABLE Authors (
+author_id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100) NOT NULL
+);
+
+SELECT * FROM Register;
+SELECT * FROM Books;
